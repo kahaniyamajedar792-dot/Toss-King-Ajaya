@@ -3,94 +3,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Toss King Ajaya</title>
+  <title>TOSS KING AJAYA ™</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <style>
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
     body {
-      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      background-color: #0b1118;
       color: #ffffff;
       min-height: 100vh;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
       padding: 20px;
-      text-align: center;
     }
     .card {
-      background: rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(10px);
-      border-radius: 20px;
-      padding: 40px 25px;
-      max-width: 450px;
+      background: #111923;
+      border-radius: 24px;
+      padding: 35px 25px;
+      max-width: 420px;
       width: 100%;
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-    .profile-img {
-      width: 130px;
-      height: 130px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 4px solid #00c6ff;
-      margin-bottom: 20px;
-      box-shadow: 0 0 20px rgba(0, 198, 255, 0.6);
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
     }
     h1 {
-      font-size: 28px;
-      margin-bottom: 10px;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 20px;
       color: #ffffff;
-      font-weight: 700;
       text-transform: uppercase;
+    }
+    .yellow-badge {
+      background-color: #ccff00;
+      color: #000000;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 12px 15px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+    .timer-text {
+      font-size: 13px;
+      color: #a0aec0;
+      font-weight: 700;
+      margin-bottom: 20px;
       letter-spacing: 1px;
     }
-    p {
-      font-size: 16px;
-      color: #e0e0e0;
-      margin-bottom: 30px;
-      line-height: 1.5;
+    .timer-text span {
+      color: #22c55e;
     }
     .btn {
-      display: block;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
       width: 100%;
       padding: 16px;
-      background: linear-gradient(45deg, #0088cc, #00c6ff);
+      background: linear-gradient(180deg, #991b1b 0%, #7f1d1d 100%);
       color: #ffffff;
       text-decoration: none;
-      font-size: 18px;
-      font-weight: bold;
-      border-radius: 50px;
-      box-shadow: 0 5px 20px rgba(0, 136, 204, 0.5);
-      transition: all 0.3s ease;
+      font-size: 16px;
+      font-weight: 800;
+      border-radius: 12px;
+      border: 1px solid #ef4444;
+      box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
       text-transform: uppercase;
-      letter-spacing: 1px;
+      letter-spacing: 0.5px;
+      animation: pulse 1.5s infinite;
     }
-    .btn:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 25px rgba(0, 136, 204, 0.8);
+    @keyframes pulse {
+      0% { transform: scale(1); box-shadow: 0 0 15px rgba(239, 68, 68, 0.4); }
+      50% { transform: scale(1.02); box-shadow: 0 0 25px rgba(239, 68, 68, 0.8); }
+      100% { transform: scale(1); box-shadow: 0 0 15px rgba(239, 68, 68, 0.4); }
+    }
+    .btn i {
+      font-size: 20px;
+      background: #ffffff;
+      color: #7f1d1d;
+      border-radius: 50%;
+      padding: 4px;
+    }
+    .disclaimer {
+      font-size: 10px;
+      color: #4a5568;
+      margin-top: 30px;
+      line-height: 1.4;
+    }
+    .ads-by {
+      font-size: 12px;
+      color: #3b82f6;
+      font-weight: 700;
+      margin-top: 15px;
     }
   </style>
 </head>
 <body>
 
   <div class="card">
-    <!-- Profile Image Placeholder -->
-    <img src="https://via.placeholder.com/150/0088cc/ffffff?text=Toss+King" alt="Toss King Ajaya" class="profile-img">
+    <h1>TOSS KING AJAYA ™</h1>
     
-    <!-- Title / Name -->
-    <h1>TOSS KING AJAYA</h1>
-    
-    <!-- Subtitle / Description -->
-    <p>Welcome to Official Telegram Channel. Join for accurate updates and predictions!</p>
+    <div class="yellow-badge">
+      Accurate analysis • Match Update • Right Prediction
+    </div>
 
-    <!-- Telegram Button Link -->
-    <a href="https://t.me/+_qGiVm6u9fkyZWM9" class="btn" target="_blank">JOIN TELEGRAM CHANNEL</a>
+    <div class="timer-text">
+      FREE JOINING ENDS IN <span id="timer">60s</span>
+    </div>
+
+    <a href="https://t.me/+_qGiVm6u9fkyZWM9" class="btn" target="_blank">
+      JOIN TELEGRAM FOR NEW UPDATE
+      <i class="fa-solid fa-paper-plane"></i>
+    </a>
+
+    <p class="disclaimer">
+      Disclaimer: This channel shares cricket updates, analysis, and general information for fans. It does not promote betting or gambling. No outcomes are guaranteed. Please verify independently and act responsibly.
+    </p>
+
+    <div class="ads-by">Ads by Theadsguru Advertising and marketing Agency</div>
   </div>
+
+  <script>
+    let seconds = 60;
+    const timerElement = document.getElementById('timer');
+    const interval = setInterval(() => {
+      seconds--;
+      if (seconds >= 0) {
+        timerElement.innerText = seconds + 's';
+      } else {
+        clearInterval(interval);
+      }
+    }, 1000);
+  </script>
 
 </body>
 </html>
